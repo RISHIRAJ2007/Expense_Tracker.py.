@@ -1,0 +1,30 @@
+SAMPLE RUN 1
+Enter expense category: Food
+Enter amount: 250
+Enter expense category: Travel
+Enter amount: 120
+Do you want to add more? (yes/no): no
+
+Your Expenses:
+Food - 250.0
+Travel - 120.0
+
+Total Expense: 370.0
+Average Expense: 185.0
+
+SAMPLE RUN 2
+Enter expense category: Shopping
+Enter amount: 500
+Enter expense category: Snacks
+Enter amount: 100
+Enter expense category: Taxi
+Enter amount: 200
+Do you want to add more? (yes/no): no
+
+Your Expenses:
+Shopping - 500.0
+Snacks - 100.0
+Taxi - 200.0
+
+Total Expense: 800.0
+Average Expense: 266.67
